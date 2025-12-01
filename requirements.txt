@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+sqlalchemy
+psycopg2-binary
+transformers
+sentence-transformers
+faiss-cpu  # or milvus client / elasticsearch
+python-dotenv
+pytest
